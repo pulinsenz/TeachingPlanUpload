@@ -1,0 +1,16 @@
+# 本地私有配置模板
+# 使用方法：复制本文件为 application-local.yml，再填入你的真实配置
+#   copy application-local.yml.example application-local.yml
+# application-local.yml 已被 .gitignore 忽略，不会提交到 Git
+
+spring:
+  datasource:
+    username: root
+    password: your_mysql_password
+
+app:
+  ai:
+    provider: mock
+    # provider: deepseek
+    deepseek:
+      api-key: sk-your-deepseek-api-key
