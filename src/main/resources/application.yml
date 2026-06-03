@@ -34,7 +34,7 @@ app:
   upload:
     dir: ./uploads
   ai:
-    provider: deepseek
+    provider: deepseek #填mock或者deepseek切换
     mock-delay-ms: 1500
     deepseek:
       api-key:

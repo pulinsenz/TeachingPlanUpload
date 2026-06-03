@@ -1,7 +1,14 @@
 # 教案文件上传 + AI 辅助解析
 
 24 小时面试小项目：基于 Spring Boot 的教案文件上传与 AI 辅助解析后端服务。
+## 项目使用
+建表sql：/src/resources/db/schema。sql
 
+自测工具：knife4j ：http://localhost:8080/doc.html#
+
+api文档和knife4j自测文档见docs文件夹
+
+AI 部分同时实现了mock和deepseek，在application.yml中的app:ai:provider:中切换，当前是deepseek，需要在yml文件中输入api
 ## 项目简介
 
 实现教案文件的上传、列表/详情查询、AI 解析全流程，满足以下能力：
