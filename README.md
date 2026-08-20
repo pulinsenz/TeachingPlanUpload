@@ -1,6 +1,6 @@
 # 教案文件上传 + AI 辅助解析
 
-24 小时面试小项目：基于 Spring Boot 的教案文件上传与 AI 辅助解析后端服务。
+24 小时小项目：基于 Spring Boot 的教案文件上传与 AI 辅助解析后端服务。
 ## 项目使用
 建表sql：/src/resources/db/schema。sql
 
